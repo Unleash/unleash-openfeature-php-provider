@@ -13,7 +13,7 @@
     "php": "^8.4",
     "ext-json": "*",
     "open-feature/sdk": "^2.2",
-    "unleash/client": "^2.10",
+    "unleash/client": "^2.10.1",
     "nyholm/psr7": "^1.8",
     "symfony/cache": "^7.0",
     "symfony/http-client": "^7.0"

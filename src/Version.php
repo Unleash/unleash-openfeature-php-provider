@@ -6,5 +6,5 @@ namespace Unleash\OpenFeature\Provider;
 
 final class Version
 {
-    public const VERSION = '0.1.0-alpha.1';
+    public const VERSION = '0.1.0';
 }
